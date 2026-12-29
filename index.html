@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MJ Web Solutions | High-Converting Landing Pages &amp; Google Sheets Catalog Sync</title>
+  <meta name="description" content="MJ Web Solutions by N. Mohamed Jalal builds fast, mobile-first, high-converting landing pages with live Google Sheets price syncing and instant WhatsApp lead routing. Serving Chennai &amp; clients worldwide." />
+  <meta name="keywords" content="MJ Web Solutions, landing page designer Chennai, WhatsApp lead routing landing page, Google Sheets live price sync website, single product landing page, N. Mohamed Jalal" />
+  <meta name="author" content="N. Mohamed Jalal - MJ Web Solutions" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MJ Web Solutions | High-Converting Landing Pages Built for WhatsApp Sales" />
+  <meta property="og:description" content="Dynamic Google Sheets pricing sync, zero-friction WhatsApp order routing, and lifetime-free hosting options. Starting at ₹899." />
+  <meta property="og:image" content="https://github.com/subconsciousman/MJ-Web-Solutions-tools/blob/main/Logo.png?raw=true" />
+  <meta property="og:url" content="https://subconsciousman.github.io/MJ-Web-Solutions/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://github.com/subconsciousman/MJ-Web-Solutions-tools/blob/main/Fevicon.png?raw=true" />
+  <link rel="apple-touch-icon" href="https://github.com/subconsciousman/MJ-Web-Solutions-tools/blob/main/Fevicon.png?raw=true" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#050811',
+              900: '#0A0F1E',
+              800: '#11182D',
+              700: '#1A2442',
+            },
+            mjyellow: {
+              400: '#FACC15',
+              500: '#EAB308',
+            },
+            mjblue: {
+              400: '#60A5FA',
+              500: '#3B82F6',
+              600: '#2563EB',
+            },
+            mjsilver: {
+              200: '#E2E8F0',
+              300: '#CBD5E1',
+              400: '#94A3B8',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #050811;
+      color: #E2E8F0;
+    }
+    .hero-glow {
+      background:
+        radial-gradient(circle at 18% 15%, rgba(59, 130, 246, 0.22), transparent 42%),
+        radial-gradient(circle at 82% 20%, rgba(250, 204, 21, 0.14), transparent 40%),
+        linear-gradient(180deg, #050811 0%, #0A0F1E 100%);
+    }
+    .silver-border {
+      border: 1px solid rgba(203, 213, 225, 0.16);
+    }
+    .silver-border-hover:hover {
+      border-color: rgba(250, 204, 21, 0.55);
+    }
+    .metallic-text {
+      background: linear-gradient(135deg, #F8FAFC 0%, #CBD5E1 48%, #94A3B8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FEF08A 0%, #FACC15 55%, #EAB308 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-mjyellow-400 selection:text-obsidian-950 pb-20 md:pb-0">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 bg-obsidian-950/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <img
+          src="https://github.com/subconsciousman/MJ-Web-Solutions-tools/blob/main/Logo.png?raw=true"
+          alt="MJ Web Solutions Logo"
+          class="h-10 sm:h-12 w-auto object-contain rounded-lg"
+        />
+        <div class="leading-tight">
+          <span class="font-display font-bold text-base sm:text-lg tracking-tight text-white block">MJ Web Solutions</span>
+          <span class="text-[11px] uppercase tracking-widest text-mjyellow-400 font-semibold block">Chennai • Worldwide</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-sm font-medium text-mjsilver-300">
+        <a href="#benefits" class="hover:text-mjyellow-400 transition">Why Us</a>
+        <a href="#industry-demos" class="hover:text-mjyellow-400 transition">Industry Demos</a>
+        <a href="#specialized-demos" class="hover:text-mjyellow-400 transition">E-Com &amp; Affiliate</a>
+        <a href="#pricing" class="hover:text-mjyellow-400 transition">Pricing</a>
+        <a href="#founder" class="hover:text-mjyellow-400 transition">Founder</a>
+        <a href="#enquiry-form" class="hover:text-mjyellow-400 transition">Hire Me</a>
+      </nav>
+
+      <!-- Header CTA -->
+      <div class="flex items-center gap-2.5">
+        <a
+          href="#enquiry-form"
+          class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-bold text-sm transition shadow-lg shadow-yellow-500/15"
+        >
+          <span>Hire Me Now</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle Menu"
+          class="lg:hidden p-2.5 rounded-xl bg-obsidian-800 border border-slate-700 text-mjsilver-200 hover:border-mjyellow-400"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-900 border-b border-slate-800 px-4 py-4 space-y-2.5 text-sm font-medium">
+      <a href="#benefits" class="block py-2 px-3 rounded-lg hover:bg-obsidian-800 text-mjsilver-200">Benefits &amp; Features</a>
+      <a href="#industry-demos" class="block py-2 px-3 rounded-lg hover:bg-obsidian-800 text-mjsilver-200">Section 1: Main Industry Demos</a>
+      <a href="#specialized-demos" class="block py-2 px-3 rounded-lg hover:bg-obsidian-800 text-mjsilver-200">Section 2: Store, PDF &amp; Affiliate Demos</a>
+      <a href="#pricing" class="block py-2 px-3 rounded-lg hover:bg-obsidian-800 text-mjsilver-200">Live Pricing &amp; 7-Day Bundles</a>
+      <a href="#founder" class="block py-2 px-3 rounded-lg hover:bg-obsidian-800 text-mjsilver-200">Managing Director &amp; Social Proof</a>
+      <a href="#contact" class="block py-2 px-3 rounded-lg hover:bg-obsidian-800 text-mjsilver-200">Contact &amp; Location</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-glow relative overflow-hidden pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Hero Copy -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-mjblue-500/10 border border-mjblue-400/30 text-mjblue-400 text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-mjyellow-400 animate-pulse"></span>
+              <span>Google Sheets Live Sync + Instant WhatsApp Checkout</span>
+            </div>
+
+            <h1 class="font-display font-bold text-3xl sm:text-5xl lg:text-[3.4rem] leading-[1.12] tracking-tight text-white">
+              Landing Pages Engineered to Turn <span class="gold-gradient-text">Clicks Into WhatsApp Orders</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-mjsilver-300 leading-relaxed max-w-2xl">
+              Stop losing ad spend on slow, confusing websites. <strong class="text-white">MJ Web Solutions</strong> builds ultra-fast, mobile-first storefronts with <strong class="text-mjyellow-400">live Google Sheets price syncing</strong> and <strong class="text-mjblue-400">pre-filled WhatsApp lead routing</strong>—starting at just <span class="text-white font-bold">₹899</span> with lifetime-free hosting options.
+            </p>
+
+            <!-- Bulleted Core Highlights -->
+            <ul class="space-y-3 text-sm sm:text-base text-mjsilver-200">
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full bg-mjyellow-400/20 text-mjyellow-400 flex items-center justify-center text-xs font-bold">✓</span>
+                <span><strong class="text-white">Dynamic Google Sheets Updates:</strong> Edit prices, discounts, or catalog items in your spreadsheet and watch your live site update automatically—no coding needed.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full bg-mjblue-500/20 text-mjblue-400 flex items-center justify-center text-xs font-bold">✓</span>
+                <span><strong class="text-white">Frictionless WhatsApp Conversion:</strong> Customers tap once to send structured, pre-filled order inquiries directly to your WhatsApp so you never miss a hot lead.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full bg-slate-400/20 text-mjsilver-200 flex items-center justify-center text-xs font-bold">✓</span>
+                <span><strong class="text-white">Zero Monthly Hosting Overhead:</strong> One-time payment setups built for local shops, fitness trainers, cloud kitchens, e-books, and affiliate marketers worldwide.</span>
+              </li>
+            </ul>
+
+            <!-- Hero CTAs -->
+            <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <a
+                href="#enquiry-form"
+                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-extrabold text-base transition shadow-xl shadow-yellow-400/20"
+              >
+                <span>Hire Me Now — Start From ₹899</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+              <a
+                href="#industry-demos"
+                class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 text-white border border-slate-600/70 font-semibold text-base transition"
+              >
+                <span>Explore 10 Live Demos</span>
+              </a>
+            </div>
+
+            <!-- Vision Quote -->
+            <p class="text-xs sm:text-sm italic text-mjsilver-400 border-l-2 border-mjyellow-400 pl-3.5">
+              "My agency may be small, but it will rule one day." — <span class="text-mjsilver-200 not-italic font-semibold">N. Mohamed Jalal, Chennai-90 (Serving Worldwide)</span>
+            </p>
+          </div>
+
+          <!-- Right Hero Interactive Preview Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-obsidian-800/90 silver-border rounded-2xl p-6 sm:p-7 shadow-2xl relative">
+              <div class="flex items-center justify-between border-b border-slate-700/80 pb-4 mb-5">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+                  <span class="w-3 h-3 rounded-full bg-mjyellow-400"></span>
+                  <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                </div>
+                <span id="live-sync-badge" class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                  <span>Live Google Sheet Sync Ready</span>
+                </span>
+              </div>
+
+              <div class="space-y-4">
+                <div class="p-4 rounded-xl bg-obsidian-900/90 border border-mjblue-500/30">
+                  <div class="flex items-center justify-between mb-1">
+                    <span class="text-xs font-bold uppercase tracking-wider text-mjblue-400">Advantage 01</span>
+                    <span class="text-xs text-mjsilver-400">Real-Time CSV</span>
+                  </div>
+                  <h2 class="text-base font-bold text-white">Google Sheets Catalog &amp; Price Engine</h2>
+                  <p class="text-xs sm:text-sm text-mjsilver-300 mt-1">Change rates in Google Sheets in 5 seconds. Your landing page fetches the updated prices automatically without developer dependency.</p>
+                </div>
+
+                <div class="p-4 rounded-xl bg-obsidian-900/90 border border-mjyellow-400/30">
+                  <div class="flex items-center justify-between mb-1">
+                    <span class="text-xs font-bold uppercase tracking-wider text-mjyellow-400">Advantage 02</span>
+                    <span class="text-xs text-mjsilver-400">Zero Drop-Off</span>
+                  </div>
+                  <h2 class="text-base font-bold text-white">Pre-Filled WhatsApp Lead Funnel</h2>
+                  <p class="text-xs sm:text-sm text-mjsilver-300 mt-1">Captures customer name, selected service, and budget, then opens WhatsApp with a clean order ticket ready to send.</p>
+                </div>
+
+                <div class="grid grid-cols-3 gap-3 pt-1 text-center">
+                  <div class="p-3 rounded-xl bg-obsidian-900 border border-slate-800">
+                    <p class="font-display font-bold text-xl sm:text-2xl text-mjyellow-400">10+</p>
+                    <p class="text-[11px] text-mjsilver-400 mt-0.5">Live Niches</p>
+                  </div>
+                  <div class="p-3 rounded-xl bg-obsidian-900 border border-slate-800">
+                    <p class="font-display font-bold text-xl sm:text-2xl text-mjblue-400">₹899</p>
+                    <p class="text-[11px] text-mjsilver-400 mt-0.5">Starting Price</p>
+                  </div>
+                  <div class="p-3 rounded-xl bg-obsidian-900 border border-slate-800">
+                    <p class="font-display font-bold text-xl sm:text-2xl text-white">7-Day</p>
+                    <p class="text-[11px] text-mjsilver-400 mt-0.5">Bundle Launch</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-16 sm:py-20 bg-obsidian-900/60 border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-mjyellow-400">Built for Sales, Not Just Looks</span>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mt-2">Why Growing Brands Choose MJ Web Solutions</h2>
+          <p class="text-sm sm:text-base text-mjsilver-300 mt-3">Every landing page is engineered to eliminate buyer friction, load instantly on 4G/5G mobile networks, and convert traffic straight into WhatsApp conversations.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-obsidian-800/80 silver-border silver-border-hover rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-mjblue-500/15 border border-mjblue-400/30 text-mjblue-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+            </div>
+            <h3 class="font-bold text-lg text-white">Google Sheets Live Sync</h3>
+            <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Update prices, stock status, or festive offers inside Google Sheets—your website reflects changes immediately.</p>
+          </article>
+
+          <article class="bg-obsidian-800/80 silver-border silver-border-hover rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-mjyellow-400/15 border border-mjyellow-400/30 text-mjyellow-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+            </div>
+            <h3 class="font-bold text-lg text-white">WhatsApp Lead Routing</h3>
+            <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Pre-filled order messages capture exact product choices and customer details so you close deals faster on chat.</p>
+          </article>
+
+          <article class="bg-obsidian-800/80 silver-border silver-border-hover rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-slate-300/10 border border-slate-300/25 text-mjsilver-200 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 class="font-bold text-lg text-white">Mobile-First Speed</h3>
+            <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Crafted for thumb-friendly mobile browsing with clean typography and instant load times for Instagram &amp; Meta ad traffic.</p>
+          </article>
+
+          <article class="bg-obsidian-800/80 silver-border silver-border-hover rounded-2xl p-6 transition">
+            <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-400 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3 class="font-bold text-lg text-white">Lifetime Free Hosting</h3>
+            <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Pay once and own your landing page without recurring server bills—plus optional affiliate link tracking built in.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Main Landing Pages (Interactive Category Launcher + Direct Links) -->
+    <section id="industry-demos" class="py-16 sm:py-20 border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-mjblue-400 mb-1.5">Section 01 • Live Portfolio Showcase</span>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Main Industry Landing Pages</h2>
+            <p class="text-sm sm:text-base text-mjsilver-300 mt-2 max-w-2xl">Click any main category card below to reveal its live sub-niche demos, or open any live project directly in a new tab.</p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-obsidian-800 border border-slate-700 text-mjsilver-300 self-start md:self-auto">
+            3 Core Sectors • 6 Live Websites
+          </span>
+        </div>
+
+        <!-- 3 Main Interactive Category Triggers -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- 1. Fitness Services -->
+          <div class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-mjblue-500/15 text-mjblue-400 border border-mjblue-400/30">01 • Fitness Services</span>
+                <span class="text-xs text-mjsilver-400">2 Live Demos</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Gyms, Fitness Centres &amp; Personal Trainers</h3>
+              <p class="text-sm text-mjsilver-300 mt-2">High-energy membership funnels, transformation showcases, and instant WhatsApp trial booking pages.</p>
+
+              <!-- Toggle Button -->
+              <button
+                type="button"
+                onclick="toggleCategoryPanel('fitness-links', this)"
+                aria-expanded="true"
+                class="mt-5 w-full flex items-center justify-between px-4 py-3 rounded-xl bg-mjblue-600 hover:bg-mjblue-500 text-white font-bold text-sm transition"
+              >
+                <span>Open Fitness Services Links</span>
+                <svg class="w-4 h-4 transition-transform rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+
+              <!-- Sub-links -->
+              <div id="fitness-links" class="mt-4 space-y-2.5">
+                <a
+                  href="https://subconsciousman.github.io/mj-fitness-centre/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700/80 hover:border-mjyellow-400 transition group"
+                >
+                  <div>
+                    <span class="text-[11px] font-bold text-mjyellow-400 block">A) Gyms &amp; Fitness Centres</span>
+                    <span class="text-sm font-semibold text-white group-hover:text-mjyellow-400 transition">MJ Fitness Centre Demo</span>
+                  </div>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-mjsilver-200 group-hover:bg-mjyellow-400 group-hover:text-obsidian-950 transition">Live ↗</span>
+                </a>
+
+                <a
+                  href="https://subconsciousman.github.io/mj-fitness-trainer/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700/80 hover:border-mjyellow-400 transition group"
+                >
+                  <div>
+                    <span class="text-[11px] font-bold text-mjyellow-400 block">B) Gym &amp; Fitness Trainers</span>
+                    <span class="text-sm font-semibold text-white group-hover:text-mjyellow-400 transition">MJ Fitness Trainer Demo</span>
+                  </div>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-mjsilver-200 group-hover:bg-mjyellow-400 group-hover:text-obsidian-950 transition">Live ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Beauty Services -->
+          <div class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-mjyellow-400/15 text-mjyellow-400 border border-mjyellow-400/30">02 • Beauty Services</span>
+                <span class="text-xs text-mjsilver-400">1 Live Demo</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Salons, Spas &amp; Beauty Parlours</h3>
+              <p class="text-sm text-mjsilver-300 mt-2">Elegant service menus, bridal &amp; grooming package selectors, and one-tap WhatsApp slot reservations.</p>
+
+              <!-- Toggle Button -->
+              <button
+                type="button"
+                onclick="toggleCategoryPanel('beauty-links', this)"
+                aria-expanded="true"
+                class="mt-5 w-full flex items-center justify-between px-4 py-3 rounded-xl bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-bold text-sm transition"
+              >
+                <span>Open Beauty Services Links</span>
+                <svg class="w-4 h-4 transition-transform rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+
+              <!-- Sub-links -->
+              <div id="beauty-links" class="mt-4 space-y-2.5">
+                <a
+                  href="https://subconsciousman.github.io/MJ-Beauty-Centre/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700/80 hover:border-mjyellow-400 transition group"
+                >
+                  <div>
+                    <span class="text-[11px] font-bold text-mjblue-400 block">A) Salon &amp; Parlour</span>
+                    <span class="text-sm font-semibold text-white group-hover:text-mjyellow-400 transition">MJ Beauty Centre Demo</span>
+                  </div>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-mjsilver-200 group-hover:bg-mjyellow-400 group-hover:text-obsidian-950 transition">Live ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Food Service -->
+          <div class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200/15 text-mjsilver-200 border border-slate-300/30">03 • Food Services</span>
+                <span class="text-xs text-mjsilver-400">3 Live Demos</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Cloud Kitchens, Bakeries &amp; Chaat Shops</h3>
+              <p class="text-sm text-mjsilver-300 mt-2">Zero-commission direct ordering menus built to bypass heavy food-app commissions via WhatsApp carts.</p>
+
+              <!-- Toggle Button -->
+              <button
+                type="button"
+                onclick="toggleCategoryPanel('food-links', this)"
+                aria-expanded="true"
+                class="mt-5 w-full flex items-center justify-between px-4 py-3 rounded-xl bg-mjblue-600 hover:bg-mjblue-500 text-white font-bold text-sm transition"
+              >
+                <span>Open Food Services Links</span>
+                <svg class="w-4 h-4 transition-transform rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+
+              <!-- Sub-links -->
+              <div id="food-links" class="mt-4 space-y-2.5">
+                <a
+                  href="https://subconsciousman.github.io/MJ-Food-Service/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700/80 hover:border-mjyellow-400 transition group"
+                >
+                  <div>
+                    <span class="text-[11px] font-bold text-mjyellow-400 block">A) Cloud Kitchen &amp; Hotel</span>
+                    <span class="text-sm font-semibold text-white group-hover:text-mjyellow-400 transition">MJ Food Service Demo</span>
+                  </div>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-mjsilver-200 group-hover:bg-mjyellow-400 group-hover:text-obsidian-950 transition">Live ↗</span>
+                </a>
+
+                <a
+                  href="https://subconsciousman.github.io/MJ-Bakery/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700/80 hover:border-mjyellow-400 transition group"
+                >
+                  <div>
+                    <span class="text-[11px] font-bold text-mjyellow-400 block">B) Bakery &amp; Cake Shop</span>
+                    <span class="text-sm font-semibold text-white group-hover:text-mjyellow-400 transition">MJ Bakery Demo</span>
+                  </div>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-mjsilver-200 group-hover:bg-mjyellow-400 group-hover:text-obsidian-950 transition">Live ↗</span>
+                </a>
+
+                <a
+                  href="https://subconsciousman.github.io/MJ-Chat-Hub/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700/80 hover:border-mjyellow-400 transition group"
+                >
+                  <div>
+                    <span class="text-[11px] font-bold text-mjyellow-400 block">C) Chaat &amp; Snacks Shop</span>
+                    <span class="text-sm font-semibold text-white group-hover:text-mjyellow-400 transition">MJ Chaat Hub Demo</span>
+                  </div>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-mjsilver-200 group-hover:bg-mjyellow-400 group-hover:text-obsidian-950 transition">Live ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Specialized Commerce, Admin Portal, PDF & Affiliate Landing Pages -->
+    <section id="specialized-demos" class="py-16 sm:py-20 bg-obsidian-900/50 border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-mjyellow-400 mb-1.5">Section 02 • High-Conversion Systems</span>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Storefronts, Digital Products &amp; Affiliate Funnels</h2>
+          <p class="text-sm sm:text-base text-mjsilver-300 mt-2 max-w-2xl">Explore production builds featuring owner admin portals, digital PDF checkouts, Amazon affiliate product pages, and dynamic affiliate referral tracking.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- 1. Meat Shop With Admin Portal -->
+          <article class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <span class="inline-block text-xs font-bold px-2.5 py-1 rounded-md bg-mjblue-500/15 text-mjblue-400 border border-mjblue-400/30 mb-3">01 • Local Store + Admin</span>
+              <h3 class="font-display font-bold text-lg text-white">Meat Shop With Admin Portal Landing Page</h3>
+              <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Complete fresh meat &amp; broiler storefront equipped with an owner price-control admin portal and instant WhatsApp delivery orders.</p>
+            </div>
+            <a
+              href="https://subconsciousman.github.io/kamal-chicken/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-obsidian-900 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-700 hover:border-mjyellow-400 font-bold text-sm transition"
+            >
+              <span>View Kamal Chicken Live</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <!-- 2. E-Book / PDF Landing Page -->
+          <article class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <span class="inline-block text-xs font-bold px-2.5 py-1 rounded-md bg-mjyellow-400/15 text-mjyellow-400 border border-mjyellow-400/30 mb-3">02 • Digital Product</span>
+              <h3 class="font-display font-bold text-lg text-white">E-Book / PDF Landing Page</h3>
+              <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Persuasive long-form sales funnel crafted for creators and coaches selling digital guides, blueprints, and courses.</p>
+            </div>
+            <a
+              href="https://subconsciousman.github.io/rcm-starter-blueprint/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-obsidian-900 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-700 hover:border-mjyellow-400 font-bold text-sm transition"
+            >
+              <span>View PDF Blueprint Live</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <!-- 3. Single Product Amazon Affiliate Landing Page -->
+          <article class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <span class="inline-block text-xs font-bold px-2.5 py-1 rounded-md bg-mjblue-500/15 text-mjblue-400 border border-mjblue-400/30 mb-3">03 • Amazon Affiliate</span>
+              <h3 class="font-display font-bold text-lg text-white">Single Product Amazon Affiliate Page</h3>
+              <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Focused single-product pre-sell page built for <strong class="text-white">Kitchen King (Amazon)</strong> to warm up buyers before affiliate click-through.</p>
+            </div>
+            <a
+              href="https://subconsciousman.github.io/kitchen-king/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-obsidian-900 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-700 hover:border-mjyellow-400 font-bold text-sm transition"
+            >
+              <span>View Kitchen King Live</span>
+              <span>↗</span>
+            </a>
+          </article>
+
+          <!-- 4. Affiliate Program with Custom Referral Link -->
+          <article class="bg-obsidian-800/90 silver-border silver-border-hover rounded-2xl p-6 flex flex-col justify-between transition">
+            <div>
+              <span class="inline-block text-xs font-bold px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 mb-3">04 • Referral Engine</span>
+              <h3 class="font-display font-bold text-lg text-white">Affiliate Program With Custom Link</h3>
+              <p class="text-sm text-mjsilver-300 mt-2 leading-relaxed">Share personalized affiliate links simply by adding your promoter name at the end of the URL for automatic attribution.</p>
+            </div>
+            <a
+              href="https://subconsciousman.github.io/7-Day-Reset-Blueprint-Affiliates-Team/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-obsidian-900 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-700 hover:border-mjyellow-400 font-bold text-sm transition"
+            >
+              <span>View Affiliate Funnel Live</span>
+              <span>↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section (Synced Live from Google Sheets CSVs) -->
+    <section id="pricing" class="py-16 sm:py-20 border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-mjyellow-400 mb-1.5">Transparent One-Time Investment</span>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-white">Landing Page Packages &amp; 7-Day Bundles</h2>
+            <p class="text-sm sm:text-base text-mjsilver-300 mt-2 max-w-2xl">Powered live by our Google Sheets CSV catalog. Click <strong class="text-white">Select Plan</strong> on any card to pre-fill your WhatsApp order inquiry.</p>
+          </div>
+          <button
+            type="button"
+            onclick="loadLiveSheetData(true)"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-slate-600/80 text-xs sm:text-sm font-semibold text-mjsilver-200 transition self-start md:self-auto"
+          >
+            <svg id="sync-spinner" class="w-4 h-4 text-mjyellow-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            <span id="sync-status-text">Synced with Google Sheets</span>
+          </button>
+        </div>
+
+        <!-- Core 3 Services Grid -->
+        <div id="services-grid" class="grid lg:grid-cols-3 gap-7">
+          <!-- Fallback / Initial Cards (Auto-updated by Google Sheets CSV on load) -->
+          <article class="bg-obsidian-800/90 silver-border rounded-2xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-mjblue-400">Service 01</span>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300">Lifetime Free</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl text-white">Single Product Landing Page</h3>
+              <p class="text-xs text-mjsilver-400 mt-1">1 Dedicated High-Converting Product Page</p>
+
+              <div class="mt-5 flex items-baseline gap-2.5">
+                <span class="text-sm text-mjsilver-400 line-through">₹1,999</span>
+                <span class="font-display font-extrabold text-4xl text-mjyellow-400">₹899</span>
+                <span class="text-xs text-mjsilver-300">one-time</span>
+              </div>
+
+              <p class="text-sm text-mjsilver-300 mt-4 leading-relaxed">Ideal for testing winning products, e-books, or single-offer ads with direct WhatsApp checkout.</p>
+
+              <ul class="mt-5 pt-5 border-t border-slate-700/80 space-y-2.5 text-xs sm:text-sm text-mjsilver-200">
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> Lifetime Free Hosting (One-Time Payment)</li>
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> No Monthly Maintenance</li>
+                <li class="flex items-center gap-2"><span class="text-mjblue-400 font-bold">•</span> Post-Delivery Revision: <strong class="text-white">₹299 fixed / edit</strong></li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="selectPlanForEnquiry('Single Product Landing Page (₹899)')"
+              class="mt-7 w-full py-3.5 px-5 rounded-xl bg-obsidian-900 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-600 hover:border-mjyellow-400 font-bold text-sm transition"
+            >
+              Choose Single Product (₹899)
+            </button>
+          </article>
+
+          <article class="bg-obsidian-800 border-2 border-mjyellow-400 rounded-2xl p-7 flex flex-col justify-between shadow-2xl shadow-yellow-400/10 relative">
+            <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-mjyellow-400 text-obsidian-950 text-xs font-extrabold uppercase tracking-wider">Most Popular</span>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-mjyellow-400">Service 02</span>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300">Lifetime Free</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl text-white">Multi-Product Landing Page</h3>
+              <p class="text-xs text-mjsilver-400 mt-1">Up to 3 Products (1-2-3 Catalog Layout)</p>
+
+              <div class="mt-5 flex items-baseline gap-2.5">
+                <span class="text-sm text-mjsilver-400 line-through">₹3,999</span>
+                <span class="font-display font-extrabold text-4xl text-mjyellow-400">₹1,899</span>
+                <span class="text-xs text-mjsilver-300">one-time</span>
+              </div>
+
+              <p class="text-sm text-mjsilver-300 mt-4 leading-relaxed">Showcase up to 3 core products or variants with instant WhatsApp order routing and mobile-first speed.</p>
+
+              <ul class="mt-5 pt-5 border-t border-slate-700/80 space-y-2.5 text-xs sm:text-sm text-mjsilver-200">
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> Lifetime Free Hosting (One-Time Payment)</li>
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> Google Sheets Price Sync Ready</li>
+                <li class="flex items-center gap-2"><span class="text-mjblue-400 font-bold">•</span> Post-Delivery Revision: <strong class="text-white">₹299 fixed / edit</strong></li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="selectPlanForEnquiry('Multi-Product Landing Page (₹1,899)')"
+              class="mt-7 w-full py-3.5 px-5 rounded-xl bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-extrabold text-sm transition shadow-lg shadow-yellow-400/20"
+            >
+              Choose Multi-Product (₹1,899)
+            </button>
+          </article>
+
+          <article class="bg-obsidian-800/90 silver-border rounded-2xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-mjblue-400">Service 03</span>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-mjblue-500/15 text-mjblue-300">Full Storefront</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl text-white">Complete Business Landing Page</h3>
+              <p class="text-xs text-mjsilver-400 mt-1">Meat Shop / Tea Shop / Bakery / Hotel / Clothing / Grocery</p>
+
+              <div class="mt-5 flex items-baseline gap-2.5">
+                <span class="text-sm text-mjsilver-400 line-through">₹9,999</span>
+                <span class="font-display font-extrabold text-4xl text-mjyellow-400">₹5,499</span>
+                <span class="text-xs text-mjsilver-300">one-time</span>
+              </div>
+
+              <p class="text-sm text-mjsilver-300 mt-4 leading-relaxed">Full digital storefront with live Google Sheets price syncing, category menus, and automated WhatsApp order cart.</p>
+
+              <ul class="mt-5 pt-5 border-t border-slate-700/80 space-y-2.5 text-xs sm:text-sm text-mjsilver-200">
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> Lifetime Free Without Maintenance</li>
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> Optional Maintenance: ₹1,000–₹5,000 (revenue-linked)</li>
+                <li class="flex items-center gap-2"><span class="text-mjblue-400 font-bold">•</span> Post-Delivery Revision: <strong class="text-white">₹1,599 fixed / edit</strong></li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="selectPlanForEnquiry('Complete Business Landing Page (₹5,499)')"
+              class="mt-7 w-full py-3.5 px-5 rounded-xl bg-mjblue-600 hover:bg-mjblue-500 text-white font-bold text-sm transition"
+            >
+              Choose Business Storefront (₹5,499)
+            </button>
+          </article>
+        </div>
+
+        <!-- Entrepreneur 7-Day Special Package -->
+        <div class="mt-14 bg-gradient-to-br from-obsidian-800 via-obsidian-900 to-obsidian-800 silver-border rounded-3xl p-6 sm:p-10">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-8 border-b border-slate-700/80">
+            <div>
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-mjyellow-400/15 border border-mjyellow-400/40 text-mjyellow-400 text-xs font-bold uppercase tracking-wider">
+                ⚡ Special Package for Entrepreneurs • 7-Day Rapid Launch
+              </span>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white mt-2">Bulk Single-Product Landing Page Deals</h3>
+              <p class="text-sm text-mjsilver-300 mt-1">Launching multiple ad campaigns, dropshipping products, or affiliate offers? Save big with our 7-day entrepreneur bundles.</p>
+            </div>
+          </div>
+
+          <div id="bundles-grid" class="grid md:grid-cols-3 gap-6 mt-8">
+            <!-- Bundle 1 -->
+            <div class="bg-obsidian-950/80 silver-border rounded-2xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase text-mjblue-400">7-Day Plan • Option 01</span>
+                  <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">SAVE ₹1,746</span>
+                </div>
+                <h4 class="font-display font-bold text-xl text-white mt-2">5 Single-Product Landing Pages</h4>
+                <div class="mt-4 flex items-baseline gap-2">
+                  <span class="text-sm text-mjsilver-400 line-through">₹4,495</span>
+                  <span class="font-display font-extrabold text-3xl text-mjyellow-400">₹2,749</span>
+                  <span class="text-xs text-mjsilver-400">(~₹550/page)</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mjsilver-300 mt-3">5 separate high-converting single-product pages delivered within 7 days.</p>
+              </div>
+              <button
+                type="button"
+                onclick="selectPlanForEnquiry('7-Day Entrepreneur Bundle: 5 Landing Pages (₹2,749)')"
+                class="mt-6 w-full py-3 px-4 rounded-xl bg-obsidian-800 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-700 font-bold text-sm transition"
+              >
+                Book 5-Page Bundle (₹2,749)
+              </button>
+            </div>
+
+            <!-- Bundle 2 -->
+            <div class="bg-obsidian-950/90 border border-mjyellow-400/60 rounded-2xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase text-mjyellow-400">7-Day Plan • Option 02</span>
+                  <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded bg-mjyellow-400 text-obsidian-950">BEST VALUE</span>
+                </div>
+                <h4 class="font-display font-bold text-xl text-white mt-2">10 Single-Product Landing Pages</h4>
+                <div class="mt-4 flex items-baseline gap-2">
+                  <span class="text-sm text-mjsilver-400 line-through">₹8,990</span>
+                  <span class="font-display font-extrabold text-3xl text-mjyellow-400">₹5,599</span>
+                  <span class="text-xs text-mjsilver-400">(~₹560/page)</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mjsilver-300 mt-3">10 separate high-converting single-product pages delivered within 7 days for rapid scaling.</p>
+              </div>
+              <button
+                type="button"
+                onclick="selectPlanForEnquiry('7-Day Entrepreneur Bundle: 10 Landing Pages (₹5,599)')"
+                class="mt-6 w-full py-3 px-4 rounded-xl bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-extrabold text-sm transition"
+              >
+                Book 10-Page Bundle (₹5,599)
+              </button>
+            </div>
+
+            <!-- Custom Plan -->
+            <div class="bg-obsidian-950/80 silver-border rounded-2xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase text-mjsilver-300">Tailored Solution</span>
+                  <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded bg-mjblue-500/20 text-mjblue-300">CUSTOM</span>
+                </div>
+                <h4 class="font-display font-bold text-xl text-white mt-2">Custom Agency Plan</h4>
+                <div class="mt-4">
+                  <span class="font-display font-extrabold text-2xl text-white">Custom Quote</span>
+                </div>
+                <p class="text-xs sm:text-sm text-mjsilver-300 mt-3">Need multi-vendor catalogs, custom calculators, or bespoke workflows? Tell us your exact requirements.</p>
+              </div>
+              <button
+                type="button"
+                onclick="selectPlanForEnquiry('Custom Agency Plan (Request Quote)')"
+                class="mt-6 w-full py-3 px-4 rounded-xl bg-mjblue-600 hover:bg-mjblue-500 text-white font-bold text-sm transition"
+              >
+                Contact for Custom Plan
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof & Managing Director Section -->
+    <section id="founder" class="py-16 sm:py-20 bg-obsidian-900/60 border-b border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <!-- Managing Director Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-obsidian-800 silver-border rounded-3xl p-6 sm:p-8 text-center shadow-2xl">
+              <div class="relative w-36 h-36 sm:w-44 sm:h-44 mx-auto rounded-2xl overflow-hidden border-2 border-mjyellow-400 shadow-lg">
+                <img
+                  src="https://github.com/subconsciousman/MJ-Web-Solutions-tools/blob/main/Owner.jpeg?raw=true"
+                  alt="N. Mohamed Jalal - Managing Director of MJ Web Solutions"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <span class="inline-block mt-5 px-3 py-1 rounded-full bg-mjblue-500/15 text-mjblue-400 text-xs font-bold uppercase tracking-wider">Managing Director</span>
+              <h2 class="font-display font-bold text-2xl text-white mt-2">N. MOHAMED JALAL</h2>
+              <p class="text-sm text-mjsilver-300 mt-1">Founder, MJ Web Solutions • Chennai-90</p>
+              <p class="text-sm italic text-mjyellow-400 mt-4 font-medium">"My agency may be small, but it will rule one day."</p>
+
+              <div class="mt-6 pt-5 border-t border-slate-700/80 flex flex-wrap justify-center gap-3 text-xs font-semibold">
+                <a href="https://instagram.com/jalal_psychology" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700 text-mjsilver-200 hover:text-mjyellow-400 transition">
+                  Instagram: @jalal_psychology
+                </a>
+                <a href="https://www.youtube.com/@subconsciousman" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-obsidian-900 hover:bg-obsidian-950 border border-slate-700 text-mjsilver-200 hover:text-mjyellow-400 transition">
+                  YouTube: @subconsciousman
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Proof / Client Wins -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-mjyellow-400">Proven Track Record</span>
+              <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mt-1.5">Real Storefronts Running Live Across Industries</h2>
+              <p class="text-sm sm:text-base text-mjsilver-300 mt-2">From Chennai neighborhood retailers to digital educators and affiliate teams, business owners rely on our single-file speed and WhatsApp automation.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <blockquote class="bg-obsidian-800/80 silver-border rounded-2xl p-5">
+                <div class="flex items-center gap-1 text-mjyellow-400 text-sm mb-2">★★★★★</div>
+                <p class="text-sm text-mjsilver-200 leading-relaxed">"Updating daily chicken &amp; meat rates used to be a headache. With the built-in admin portal and WhatsApp order flow, customers order directly without calling repeatedly."</p>
+                <footer class="mt-3 text-xs font-bold text-white">— Kamal Chicken Storefront <span class="text-mjsilver-400 font-normal">(Retail Meat &amp; Broiler)</span></footer>
+              </blockquote>
+
+              <blockquote class="bg-obsidian-800/80 silver-border rounded-2xl p-5">
+                <div class="flex items-center gap-1 text-mjyellow-400 text-sm mb-2">★★★★★</div>
+                <p class="text-sm text-mjsilver-200 leading-relaxed">"Our affiliate promoters simply add their name to the link and share it on WhatsApp status. Every lead routes cleanly with zero monthly software fees."</p>
+                <footer class="mt-3 text-xs font-bold text-white">— 7-Day Reset Blueprint Team <span class="text-mjsilver-400 font-normal">(Digital E-Book &amp; Affiliates)</span></footer>
+              </blockquote>
+
+              <blockquote class="bg-obsidian-800/80 silver-border rounded-2xl p-5">
+                <div class="flex items-center gap-1 text-mjyellow-400 text-sm mb-2">★★★★★</div>
+                <p class="text-sm text-mjsilver-200 leading-relaxed">"Instead of paying 30% commission to food delivery apps, our regular bakery and cloud kitchen customers send orders straight to our WhatsApp."</p>
+                <footer class="mt-3 text-xs font-bold text-white">— MJ Food &amp; Bakery Partners <span class="text-mjsilver-400 font-normal">(Cloud Kitchen &amp; Bakery)</span></footer>
+              </blockquote>
+
+              <blockquote class="bg-obsidian-800/80 silver-border rounded-2xl p-5">
+                <div class="flex items-center gap-1 text-mjyellow-400 text-sm mb-2">★★★★★</div>
+                <p class="text-sm text-mjsilver-200 leading-relaxed">"Fast delivery, clean mobile layout, and crystal-clear one-time pricing. Our gym trial inquiries jumped right after linking our Instagram bio."</p>
+                <footer class="mt-3 text-xs font-bold text-white">— Fitness &amp; Salon Clients <span class="text-mjsilver-400 font-normal">(Local Service Brands)</span></footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive WhatsApp Conversion Form & Contact Section -->
+    <section id="enquiry-form" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Interactive Form -->
+          <div class="lg:col-span-7 bg-obsidian-800 silver-border rounded-3xl p-6 sm:p-10 shadow-2xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-mjyellow-400 mb-1.5">Direct WhatsApp Project Desk</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">Launch Your Landing Page Today</h2>
+            <p class="text-sm text-mjsilver-300 mt-1.5">Fill in your details below to generate a structured project inquiry directly on WhatsApp (<strong class="text-white">+91 95001 04674</strong>).</p>
+
+            <form id="whatsapp-lead-form" class="mt-6 space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="lead-name" class="block text-xs font-bold uppercase tracking-wider text-mjsilver-300 mb-1.5">Your Name *</label>
+                  <input
+                    id="lead-name"
+                    type="text"
+                    required
+                    placeholder="e.g., Karthik / Priya"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-mjyellow-400"
+                  />
+                </div>
+                <div>
+                  <label for="lead-phone" class="block text-xs font-bold uppercase tracking-wider text-mjsilver-300 mb-1.5">Your WhatsApp Number *</label>
+                  <input
+                    id="lead-phone"
+                    type="tel"
+                    required
+                    placeholder="e.g., +91 98765 43210"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-mjyellow-400"
+                  />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="lead-business" class="block text-xs font-bold uppercase tracking-wider text-mjsilver-300 mb-1.5">Business / Niche Type *</label>
+                  <input
+                    id="lead-business"
+                    type="text"
+                    required
+                    placeholder="e.g., Gym, Bakery, Meat Shop, E-Book, Amazon"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-mjyellow-400"
+                  />
+                </div>
+                <div>
+                  <label for="lead-plan" class="block text-xs font-bold uppercase tracking-wider text-mjsilver-300 mb-1.5">Select Package *</label>
+                  <select
+                    id="lead-plan"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-mjyellow-400"
+                  >
+                    <option value="Single Product Landing Page (₹899)">Service 1: Single Product Landing Page (₹899)</option>
+                    <option value="Multi-Product Landing Page (₹1,899)">Service 2: Multi-Product Landing Page (₹1,899)</option>
+                    <option value="Complete Business Landing Page (₹5,499)">Service 3: Complete Business Landing Page (₹5,499)</option>
+                    <option value="7-Day Entrepreneur Bundle: 5 Landing Pages (₹2,749)">7-Day Bundle: 5 Single-Product Pages (₹2,749)</option>
+                    <option value="7-Day Entrepreneur Bundle: 10 Landing Pages (₹5,599)">7-Day Bundle: 10 Single-Product Pages (₹5,599)</option>
+                    <option value="Custom Agency Plan (Request Quote)">Custom Plan (As Per Need)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="lead-notes" class="block text-xs font-bold uppercase tracking-wider text-mjsilver-300 mb-1.5">Project Requirements &amp; Google Sheets Sync Need</label>
+                <textarea
+                  id="lead-notes"
+                  rows="3"
+                  placeholder="Tell us about your products, reference demo you liked, or if you need live Google Sheets price syncing..."
+                  class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-mjyellow-400"
+                ></textarea>
+              </div>
+
+              <p id="form-error" class="hidden text-xs font-semibold text-red-400"></p>
+
+              <button
+                type="submit"
+                class="w-full py-4 px-6 rounded-xl bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-extrabold text-base transition shadow-xl shadow-yellow-400/20 flex items-center justify-center gap-2.5"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span>Send Order Inquiry via WhatsApp</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Direct Contact & Google Maps Card -->
+          <div id="contact" class="lg:col-span-5 space-y-6">
+            <div class="bg-obsidian-800/90 silver-border rounded-3xl p-6 sm:p-8 space-y-5">
+              <span class="text-xs font-bold uppercase tracking-widest text-mjblue-400">Direct Agency Desk</span>
+              <h3 class="font-display font-bold text-2xl text-white">Contact MJ Web Solutions</h3>
+              <p class="text-sm text-mjsilver-300">Based in Chennai-90, Tamil Nadu — building high-converting landing pages for clients across India &amp; worldwide.</p>
+
+              <ul class="space-y-4 text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-mjyellow-400/15 text-mjyellow-400 flex items-center justify-center shrink-0 font-bold">WA</span>
+                  <div>
+                    <span class="text-xs text-mjsilver-400 block">WhatsApp &amp; Direct Call</span>
+                    <a href="https://wa.me/919500104674?text=Hello%20N.%20Mohamed%20Jalal!%20I%20visited%20MJ%20Web%20Solutions%20and%20want%20to%20build%20a%20landing%20page." target="_blank" rel="noopener noreferrer" class="font-bold text-white hover:text-mjyellow-400 transition">+91 95001 04674</a>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-mjblue-500/15 text-mjblue-400 flex items-center justify-center shrink-0 font-bold">@</span>
+                  <div>
+                    <span class="text-xs text-mjsilver-400 block">Official Email</span>
+                    <a href="mailto:jalal9500104674@gmail.com" class="font-bold text-white hover:text-mjyellow-400 transition break-all">jalal9500104674@gmail.com</a>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-slate-300/15 text-mjsilver-200 flex items-center justify-center shrink-0 font-bold">📍</span>
+                  <div>
+                    <span class="text-xs text-mjsilver-400 block">Headquarters &amp; Service Reach</span>
+                    <span class="font-bold text-white block">Chennai-90, Tamil Nadu, India</span>
+                    <span class="text-xs text-mjyellow-400">We Work Worldwide</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Chennai+600090+Tamil+Nadu+India"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-obsidian-950 hover:bg-obsidian-900 border border-slate-700 hover:border-mjblue-400 text-white font-semibold text-xs sm:text-sm transition"
+                >
+                  <span>Open Chennai-90 in Google Maps</span>
+                  <span>↗</span>
+                </a>
+                <a
+                  href="https://wa.me/919500104674?text=Hi%20MJ%20Web%20Solutions!%20I%20want%20to%20hire%20you%20for%20a%20landing%20page."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian-950 font-extrabold text-xs sm:text-sm transition"
+                >
+                  <span>Instant WhatsApp Chat</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-obsidian-950 border-t border-slate-800/90 pt-12 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-8 border-b border-slate-800/80">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img
+            src="https://github.com/subconsciousman/MJ-Web-Solutions-tools/blob/main/Footer.png?raw=true"
+            alt="MJ Web Solutions Footer Banner"
+            class="h-14 sm:h-16 w-auto object-contain rounded-xl"
+          />
+          <div>
+            <p class="font-display font-bold text-lg text-white">MJ Web Solutions</p>
+            <p class="text-xs text-mjsilver-400">Managing Director: N. Mohamed Jalal • Chennai-90 • Worldwide</p>
+            <p class="text-xs text-mjyellow-400 mt-0.5">Dynamic Google Sheets Sync &amp; WhatsApp Lead Systems</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-4 text-xs sm:text-sm font-semibold text-mjsilver-300">
+          <a href="https://wa.me/919500104674" target="_blank" rel="noopener noreferrer" class="hover:text-mjyellow-400 transition">WhatsApp: +91 95001 04674</a>
+          <a href="https://instagram.com/jalal_psychology" target="_blank" rel="noopener noreferrer" class="hover:text-mjyellow-400 transition">Instagram (@jalal_psychology)</a>
+          <a href="https://www.youtube.com/@subconsciousman" target="_blank" rel="noopener noreferrer" class="hover:text-mjyellow-400 transition">YouTube (@subconsciousman)</a>
+          <a href="mailto:jalal9500104674@gmail.com" class="hover:text-mjyellow-400 transition">jalal9500104674@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-mjsilver-400 text-center sm:text-left">
+        <p>© <span id="current-year"></span> MJ Web Solutions. All rights reserved.</p>
+        <p class="italic text-mjsilver-300">"My agency may be small, but it will rule one day."</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom WhatsApp Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-obsidian-950/95 backdrop-blur-md border-t border-slate-800 px-4 py-2.5 flex items-center gap-2.5">
+    <a
+      href="#enquiry-form"
+      class="flex-1 py-2.5 px-3 rounded-xl bg-mjyellow-400 text-obsidian-950 font-extrabold text-xs text-center shadow-lg"
+    >
+      Hire Me Now (₹899+)
+    </a>
+    <a
+      href="https://wa.me/919500104674?text=Hello%20MJ%20Web%20Solutions!%20I%20want%20to%20enquire%20about%20a%20landing%20page."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-500 text-obsidian-950 font-extrabold text-xs text-center shadow-lg"
+    >
+      WhatsApp Direct
+    </a>
+  </div>
+
+  <!-- Vanilla JavaScript: CSV Parser, Live Google Sheets Sync, Interactive Toggles & WhatsApp Funnel -->
+  <script>
+    const WHATSAPP_NUMBER = '919500104674';
+    const SERVICES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTWz4z_VDRna7oJiaZ_VMqk5atxucrrrCBpWCkh0xt1BOQ0wPXSb-DIeXz7PZZEvIgX0xQd9loCrCSb/pub?gid=0&single=true&output=csv';
+    const BUNDLES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTWz4z_VDRna7oJiaZ_VMqk5atxucrrrCBpWCkh0xt1BOQ0wPXSb-DIeXz7PZZEvIgX0xQd9loCrCSb/pub?gid=1505157599&single=true&output=csv';
+
+    // Set current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Section 1 Category Accordion Toggle
+    function toggleCategoryPanel(panelId, btnEl) {
+      const panel = document.getElementById(panelId);
+      const icon = btnEl.querySelector('svg');
+      const isHidden = panel.classList.toggle('hidden');
+      btnEl.setAttribute('aria-expanded', String(!isHidden));
+      if (icon) {
+        icon.classList.toggle('rotate-180', !isHidden);
+      }
+    }
+
+    // Pre-fill Plan & Scroll to Form
+    function selectPlanForEnquiry(planLabel) {
+      const planSelect = document.getElementById('lead-plan');
+      let matched = false;
+      for (let i = 0; i < planSelect.options.length; i++) {
+        if (planSelect.options[i].value === planLabel) {
+          planSelect.selectedIndex = i;
+          matched = true;
+          break;
+        }
+      }
+      if (!matched) {
+        const opt = document.createElement('option');
+        opt.value = planLabel;
+        opt.textContent = planLabel;
+        planSelect.appendChild(opt);
+        planSelect.value = planLabel;
+      }
+      document.getElementById('enquiry-form').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('lead-name').focus(), 450);
+    }
+
+    // RFC-4180 Compliant CSV Parser (Handles quoted commas cleanly)
+    function parseCSV(csvText) {
+      const rows = [];
+      let currentRow = [];
+      let currentVal = '';
+      let insideQuotes = false;
+
+      for (let i = 0; i < csvText.length; i++) {
+        const char = csvText[i];
+        const nextChar = csvText[i + 1];
+
+        if (char === '"') {
+          if (insideQuotes && nextChar === '"') {
+            currentVal += '"';
+            i++;
+          } else {
+            insideQuotes = !insideQuotes;
+          }
+        } else if (char === ',' && !insideQuotes) {
+          currentRow.push(currentVal.trim());
+          currentVal = '';
+        } else if ((char === '\n' || (char === '\r' && nextChar === '\n')) && !insideQuotes) {
+          if (char === '\r') i++;
+          currentRow.push(currentVal.trim());
+          if (currentRow.some(cell => cell !== '')) rows.push(currentRow);
+          currentRow = [];
+          currentVal = '';
+        } else {
+          currentVal += char;
+        }
+      }
+      if (currentVal !== '' || currentRow.length > 0) {
+        currentRow.push(currentVal.trim());
+        if (currentRow.some(cell => cell !== '')) rows.push(currentRow);
+      }
+      if (rows.length < 2) return [];
+
+      const headers = rows[0];
+      return rows.slice(1).map(row => {
+        const obj = {};
+        headers.forEach((h, idx) => {
+          obj[h] = row[idx] !== undefined ? row[idx] : '';
+        });
+        return obj;
+      });
+    }
+
+    function formatINR(numStr) {
+      const cleaned = String(numStr || '').replace(/[^0-9.]/g, '');
+      const num = Number(cleaned);
+      if (!cleaned || isNaN(num)) return numStr;
+      return '₹' + num.toLocaleString('en-IN');
+    }
+
+    function renderServices(services) {
+      if (!services || !services.length) return;
+      const grid = document.getElementById('services-grid');
+      const planSelect = document.getElementById('lead-plan');
+
+      // Rebuild service options in dropdown cleanly while keeping bundles
+      const existingBundleOpts = Array.from(planSelect.options).filter(o => !o.dataset.dynamicService);
+
+      grid.innerHTML = services.map((item, idx) => {
+        const isPopular = String(item.Popular).toUpperCase() === 'TRUE';
+        const mrpFormatted = formatINR(item.MRP_INR);
+        const priceFormatted = formatINR(item.Selling_Price_INR);
+        const revFormatted = formatINR(item.Revision_Cost_INR);
+        const planValue = `${item.Service_Name} (${priceFormatted})`;
+
+        return `
+          <article class="${isPopular
+            ? 'bg-obsidian-800 border-2 border-mjyellow-400 shadow-2xl shadow-yellow-400/10 relative'
+            : 'bg-obsidian-800/90 silver-border'} rounded-2xl p-7 flex flex-col justify-between transition">
+            ${isPopular ? '<span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-mjyellow-400 text-obsidian-950 text-xs font-extrabold uppercase tracking-wider">Most Popular</span>' : ''}
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider ${isPopular ? 'text-mjyellow-400' : 'text-mjblue-400'}">Service 0${idx + 1}</span>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300">${item.Hosting_Term || 'Lifetime Free'}</span>
+              </div>
+              <h3 class="font-display font-bold text-2xl text-white">${item.Service_Name}</h3>
+              <p class="text-xs text-mjsilver-400 mt-1">${item.Tagline}</p>
+
+              <div class="mt-5 flex items-baseline gap-2.5">
+                ${Number(item.MRP_INR) > Number(item.Selling_Price_INR) ? `<span class="text-sm text-mjsilver-400 line-through">${mrpFormatted}</span>` : ''}
+                <span class="font-display font-extrabold text-4xl text-mjyellow-400">${priceFormatted}</span>
+                <span class="text-xs text-mjsilver-300">one-time</span>
+              </div>
+
+              <p class="text-sm text-mjsilver-300 mt-4 leading-relaxed">${item.Description}</p>
+
+              <ul class="mt-5 pt-5 border-t border-slate-700/80 space-y-2.5 text-xs sm:text-sm text-mjsilver-200">
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> ${item.Hosting_Term}</li>
+                <li class="flex items-center gap-2"><span class="text-mjyellow-400 font-bold">✓</span> ${item.Maintenance_Rule}</li>
+                <li class="flex items-center gap-2"><span class="text-mjblue-400 font-bold">•</span> Post-Delivery Revision: <strong class="text-white">${revFormatted} fixed / edit</strong></li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="selectPlanForEnquiry('${planValue.replace(/'/g, "\\'")}')"
+              class="mt-7 w-full py-3.5 px-5 rounded-xl ${isPopular
+                ? 'bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-extrabold shadow-lg shadow-yellow-400/20'
+                : 'bg-obsidian-900 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-600 hover:border-mjyellow-400 font-bold'} text-sm transition"
+            >
+              Choose ${item.Service_Name} (${priceFormatted})
+            </button>
+          </article>
+        `;
+      }).join('');
+
+      // Sync dropdown options with live service prices
+      planSelect.innerHTML = '';
+      services.forEach((item, idx) => {
+        const priceFormatted = formatINR(item.Selling_Price_INR);
+        const opt = document.createElement('option');
+        opt.value = `${item.Service_Name} (${priceFormatted})`;
+        opt.textContent = `Service ${idx + 1}: ${item.Service_Name} (${priceFormatted})`;
+        opt.dataset.dynamicService = 'true';
+        planSelect.appendChild(opt);
+      });
+      existingBundleOpts.forEach(opt => {
+        if (opt.value.includes('7-Day') || opt.value.includes('Custom')) {
+          planSelect.appendChild(opt);
+        }
+      });
+    }
+
+    function renderBundles(bundles) {
+      if (!bundles || !bundles.length) return;
+      const grid = document.getElementById('bundles-grid');
+      const planSelect = document.getElementById('lead-plan');
+
+      grid.innerHTML = bundles.map((b, idx) => {
+        const priceNum = Number(String(b.Selling_Price_INR || '').replace(/[^0-9.]/g, ''));
+        const isCustom = !priceNum || priceNum === 0;
+        const isHighlighted = String(b.Badge_Text || '').toUpperCase().includes('POPULAR');
+        const mrpFormatted = formatINR(b.MRP_INR);
+        const priceFormatted = formatINR(b.Selling_Price_INR);
+        const perPageFormatted = formatINR(b.Per_Page_Effective_INR);
+        const planValue = isCustom
+          ? `${b.Bundle_Name} (Request Quote)`
+          : `7-Day Bundle: ${b.Bundle_Name} (${priceFormatted})`;
+
+        return `
+          <div class="${isHighlighted ? 'bg-obsidian-950/90 border border-mjyellow-400/70' : 'bg-obsidian-950/80 silver-border'} rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase ${isHighlighted ? 'text-mjyellow-400' : 'text-mjblue-400'}">
+                  ${isCustom ? 'Tailored Solution' : `${b.Delivery_Window} • Option 0${idx + 1}`}
+                </span>
+                ${b.Badge_Text ? `<span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded ${isHighlighted ? 'bg-mjyellow-400 text-obsidian-950' : 'bg-emerald-500/20 text-emerald-300'}">${b.Badge_Text}</span>` : ''}
+              </div>
+              <h4 class="font-display font-bold text-xl text-white mt-2">${b.Bundle_Name}</h4>
+              <div class="mt-4 flex items-baseline gap-2">
+                ${isCustom
+                  ? `<span class="font-display font-extrabold text-2xl text-white">Custom Quote</span>`
+                  : `${Number(b.MRP_INR) > priceNum ? `<span class="text-sm text-mjsilver-400 line-through">${mrpFormatted}</span>` : ''}
+                     <span class="font-display font-extrabold text-3xl text-mjyellow-400">${priceFormatted}</span>
+                     ${Number(b.Per_Page_Effective_INR) > 0 ? `<span class="text-xs text-mjsilver-400">(~${perPageFormatted}/page)</span>` : ''}`
+                }
+              </div>
+              <p class="text-xs sm:text-sm text-mjsilver-300 mt-3">${b.Description}</p>
+            </div>
+            <button
+              type="button"
+              onclick="selectPlanForEnquiry('${planValue.replace(/'/g, "\\'")}')"
+              class="mt-6 w-full py-3 px-4 rounded-xl ${isHighlighted
+                ? 'bg-mjyellow-400 hover:bg-mjyellow-500 text-obsidian-950 font-extrabold'
+                : isCustom
+                  ? 'bg-mjblue-600 hover:bg-mjblue-500 text-white font-bold'
+                  : 'bg-obsidian-800 hover:bg-mjyellow-400 text-white hover:text-obsidian-950 border border-slate-700 font-bold'} text-sm transition"
+            >
+              ${isCustom ? 'Contact for Custom Plan' : `Book ${b.Page_Count}-Page Bundle (${priceFormatted})`}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      // Update bundle options in select dropdown
+      Array.from(planSelect.options).forEach(opt => {
+        if (!opt.dataset.dynamicService) opt.remove();
+      });
+      bundles.forEach(b => {
+        const priceNum = Number(String(b.Selling_Price_INR || '').replace(/[^0-9.]/g, ''));
+        const isCustom = !priceNum || priceNum === 0;
+        const priceFormatted = formatINR(b.Selling_Price_INR);
+        const opt = document.createElement('option');
+        opt.value = isCustom ? `${b.Bundle_Name} (Request Quote)` : `7-Day Bundle: ${b.Bundle_Name} (${priceFormatted})`;
+        opt.textContent = isCustom ? `${b.Bundle_Name} (As Per Need)` : `7-Day Bundle: ${b.Bundle_Name} (${priceFormatted})`;
+        planSelect.appendChild(opt);
+      });
+    }
+
+    async function loadLiveSheetData(isManual = false) {
+      const statusText = document.getElementById('sync-status-text');
+      const spinner = document.getElementById('sync-spinner');
+      if (spinner) spinner.classList.add('animate-spin');
+      if (statusText) statusText.textContent = 'Syncing live prices...';
+
+      try {
+        const cacheBust = `&_t=${Date.now()}`;
+        const [servicesRes, bundlesRes] = await Promise.all([
+          fetch(SERVICES_CSV_URL + cacheBust),
+          fetch(BUNDLES_CSV_URL + cacheBust)
+        ]);
+
+        if (!servicesRes.ok || !bundlesRes.ok) throw new Error('Network response not ok');
+
+        const [servicesCsv, bundlesCsv] = await Promise.all([
+          servicesRes.text(),
+          bundlesRes.text()
+        ]);
+
+        const servicesData = parseCSV(servicesCsv);
+        const bundlesData = parseCSV(bundlesCsv);
+
+        if (servicesData.length > 0) renderServices(servicesData);
+        if (bundlesData.length > 0) renderBundles(bundlesData);
+
+        if (statusText) {
+          statusText.textContent = isManual ? 'Prices Updated Just Now ✓' : 'Live Google Sheets Synced ✓';
+        }
+      } catch (err) {
+        console.warn('Using built-in fallback pricing (CSV fetch unavailable):', err);
+        if (statusText) statusText.textContent = 'Standard Pricing Active';
+      } finally {
+        if (spinner) setTimeout(() => spinner.classList.remove('animate-spin'), 400);
+      }
+    }
+
+    // Restore saved form inputs from localStorage for convenience
+    const savedLead = JSON.parse(localStorage.getItem('mj_agency_lead_draft') || '{}');
+    if (savedLead.name) document.getElementById('lead-name').value = savedLead.name;
+    if (savedLead.phone) document.getElementById('lead-phone').value = savedLead.phone;
+    if (savedLead.business) document.getElementById('lead-business').value = savedLead.business;
+
+    // WhatsApp Form Submission
+    document.getElementById('whatsapp-lead-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('lead-name').value.trim();
+      const phone = document.getElementById('lead-phone').value.trim();
+      const business = document.getElementById('lead-business').value.trim();
+      const plan = document.getElementById('lead-plan').value;
+      const notes = document.getElementById('lead-notes').value.trim();
+      const errorEl = document.getElementById('form-error');
+
+      if (!name || !phone || !business) {
+        errorEl.textContent = 'Please enter your Name, WhatsApp Number, and Business/Niche type to continue.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+      errorEl.classList.add('hidden');
+
+      localStorage.setItem('mj_agency_lead_draft', JSON.stringify({ name, phone, business }));
+
+      // Capture optional referral parameter (?ref=Name)
+      const urlParams = new URLSearchParams(window.location.search);
+      const ref = urlParams.get('ref') || 'Direct Website';
+
+      const message =
+        `Hello *N. Mohamed Jalal (MJ Web Solutions)*! 👋\n\n` +
+        `I would like to book a high-converting landing page:\n\n` +
+        `*• Client Name:* ${name}\n` +
+        `*• WhatsApp Number:* ${phone}\n` +
+        `*• Business / Niche:* ${business}\n` +
+        `*• Selected Package:* ${plan}\n` +
+        `*• Project Notes:* ${notes || 'Standard high-converting setup with WhatsApp lead routing'}\n` +
+        `*• Source / Ref:* ${ref}\n\n` +
+        `Please share the next steps to get started!`;
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // Fetch live Google Sheet CSVs on initial page load
+    document.addEventListener('DOMContentLoaded', () => loadLiveSheetData(false));
+  </script>
+</body>
+</html>
